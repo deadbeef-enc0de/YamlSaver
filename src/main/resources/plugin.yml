@@ -1,0 +1,5 @@
+name: ${project.name}
+main: net.mctitan.data.YamlSaver
+version: ${project.version}
+api-version: 1.21
+folia-supported: true
